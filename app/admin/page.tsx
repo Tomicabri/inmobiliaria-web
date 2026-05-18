@@ -11,6 +11,8 @@ import { getAllProperties } from '@/lib/firebase'
 import { siteConfig } from '@/lib/config'
 import { Property } from '@/lib/types'
 import { DeletePropertyButton } from './delete-property-button'
+export const dynamic = 'force-dynamic'
+export const revalidate = 0
 
 
 export default async function AdminPage() {

@@ -8,6 +8,8 @@ import { PropertyCard } from '@/components/property-card'
 import { getFeaturedProperties, getRecentProperties } from '@/lib/firebase'
 import { siteConfig } from '@/lib/config'
 import { Property } from '@/lib/types'
+export const dynamic = 'force-dynamic'
+export const revalidate = 0
 
 const propertyTypeIcons = {
   house: Home,
