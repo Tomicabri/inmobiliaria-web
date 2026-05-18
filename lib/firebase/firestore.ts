@@ -203,7 +203,7 @@ export async function updateProperty(
       updatedAt: Timestamp.now(),
     }
 
-    await updateDoc(docRef, updateData)
+    await updateDoc(docRef, updateData as any)
     return { error: null }
   } catch (error) {
     console.error('Error updating property:', error)
